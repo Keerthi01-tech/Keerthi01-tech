@@ -1,10 +1,6 @@
 <!-- ========== BANNER ========== -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:C2185B,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20%26%20Data%20Science%20%7C%20Sathyabama%20Institute%20of%20Science%20and%20Technology&descSize=16&descAlignY=58">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:C2185B,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20%26%20Data%20Science%20%7C%20Sathyabama%20Institute%20of%20Science%20and%20Technology&descSize=16&descAlignY=58">
-    <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:C2185B,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20%26%20Data%20Science%20%7C%20Sathyabama%20Institute%20of%20Science%20and%20Technology&descSize=16&descAlignY=58" width="100%">
-  </picture>
+  <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:C2185B,100:FF69B4&height=240&section=header&text=AI%20and%20Data%20Science&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Student%20Developer%20-%20Creator%20of%20EduGuide%20AI&descSize=20&descAlignY=58" width="100%">
 </div>
 
 <!-- ========== TITLE ========== -->
@@ -13,7 +9,7 @@
 <!-- ========== TYPING TEXT ========== -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=B.Tech+AI+%26+Data+Science+Student;Building+EduGuide+AI;Learning+Python%2C+Java+%26+C;Hackathon+Participant" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=B.Tech+AI+and+Data+Science+Student;Creator+of+EduGuide+AI;Building+Explainable+AI+for+Education;Learning+Python%2C+Java+and+C" alt="Typing SVG">
   </a>
 </div>
 
@@ -28,51 +24,78 @@
 
 <br>
 
+<!-- ========== ELEVATOR PITCH ========== -->
+<h2 align="center">🎯 My Elevator Pitch</h2>
+
+<p align="center">
+  I am a <b>B.Tech Artificial Intelligence and Data Science</b> student at <b>Sathyabama Institute of Science and Technology</b> with a <b>CGPA of 9.6</b>.<br><br>
+  I like building AI that can <b>explain its own decisions</b>. My project <b>EduGuide AI</b> predicts a student's academic risk early<br>
+  and shows <i>why</i>, so students and teachers can act in time.<br><br>
+  I learn by building, joining hackathons, and leading teams and events.
+</p>
+
+<br>
+
 <!-- ========== ABOUT ME ========== -->
 <h2 align="center">✨ About Me</h2>
 
 <table align="center" width="100%">
   <tr>
     <td width="65%" valign="top">
-      <p>🎓 B.Tech Artificial Intelligence and Data Science student at <b>Sathyabama Institute of Science and Technology</b>, with a CGPA of 9.6.</p>
-      <p>🚀 I independently built <b>EduGuide AI</b>, an explainable academic risk prediction and guidance platform using Flask, scikit-learn, SHAP and a locally run Ollama AI assistant.</p>
-      <p>🌱 I'm building my skills in Python, Java and C.</p>
-      <p>🏆 I take part in hackathons to learn by building real projects.</p>
-      <p>🤝 Member of the Student AI Chapter and the Event Management Committee.</p>
+      <p>🎓 <b>Studying:</b> B.Tech AI and Data Science (graduating 2029)</p>
+      <p>🚀 <b>Built:</b> EduGuide AI, an explainable academic risk prediction and guidance platform</p>
+      <p>🌱 <b>Learning:</b> Python, Java and C</p>
+      <p>🏆 <b>Active in:</b> hackathons and student activities</p>
+      <p>🤝 <b>Member of:</b> Student AI Chapter and the Event Management Committee</p>
+      <p>🗣️ <b>Languages:</b> English, Tamil</p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="https://github.com/Keerthi01-tech.png" alt="Keerthi Shri G" width="100%">
+      <img src="https://github.com/Keerthi01-tech.png?size=300" alt="Keerthi Shri G" width="200">
     </td>
   </tr>
 </table>
 
 <br>
 
-<!-- ========== QUICK FACTS ========== -->
-<h2 align="center">📋 Quick Facts</h2>
+<!-- ========== FEATURED PROJECT ========== -->
+<h2 align="center">🚀 Featured Project: EduGuide AI</h2>
 
-<table align="center">
+<p align="center">
+  <b>An Explainable Early-Warning System for Academic Risk Prediction and Personalized Guidance</b>
+</p>
+
+<table align="center" width="100%">
   <tr>
-    <td><b>🎓 Education</b></td>
-    <td>B.Tech AI &amp; Data Science, Sathyabama Institute of Science and Technology</td>
-  </tr>
-  <tr>
-    <td><b>📈 CGPA</b></td>
-    <td>9.6</td>
-  </tr>
-  <tr>
-    <td><b>🔭 Working on</b></td>
-    <td>EduGuide AI</td>
-  </tr>
-  <tr>
-    <td><b>🌱 Learning</b></td>
-    <td>Python, Java, C</td>
-  </tr>
-  <tr>
-    <td><b>🗣️ Languages</b></td>
-    <td>English, Tamil</td>
+    <td width="50%" valign="top">
+      <h4>🧠 What it does</h4>
+      <ul>
+        <li>Classifies student academic risk as <b>low, medium or high</b></li>
+        <li>Gives <b>personalized guidance</b> to each student</li>
+        <li>Explains every prediction using <b>SHAP</b></li>
+        <li>Separate dashboards for <b>students, teachers and administrators</b></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ Extra features</h4>
+      <ul>
+        <li>Locally run <b>AI assistant</b> (Ollama)</li>
+        <li><b>Risk-change alerts</b> and progress monitoring</li>
+        <li>Teacher <b>what-if simulator</b></li>
+        <li><b>Fairness review</b> of the model</li>
+      </ul>
+    </td>
   </tr>
 </table>
+
+<p align="center">
+  <b>Built with:</b> Python • Flask • SQLAlchemy • SQLite • scikit-learn • SHAP • pandas • Ollama • HTML • CSS • Chart.js
+</p>
+
+<div align="center">
+  <a href="https://github.com/Keerthi01-tech/EduGuide-AI">
+    <img src="https://img.shields.io/badge/View%20EduGuide%20AI%20Repository-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="EduGuide AI repository">
+  </a>
+</div>
 
 <br>
 
@@ -85,21 +108,8 @@
   </a>
 </div>
 
-<br>
-
-<!-- ========== FEATURED PROJECT ========== -->
-<h2 align="center">📌 Featured Project</h2>
-
-<div align="center">
-  <a href="https://github.com/Keerthi01-tech/EduGuide-AI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Keerthi01-tech&repo=EduGuide-AI&bg_color=00000000&title_color=FF69B4&icon_color=EF93C4&text_color=808080&hide_border=true" alt="EduGuide AI">
-  </a>
-</div>
-
 <p align="center">
-  Python • Flask • SQLAlchemy • SQLite • scikit-learn • SHAP • pandas • Ollama • Chart.js<br>
-  Risk levels (low / medium / high), SHAP explanations, dashboards for students, teachers and admins,<br>
-  a local AI assistant, risk-change alerts, a teacher what-if simulator and a fairness review.
+  <b>AI / ML:</b> scikit-learn • SHAP • pandas • Ollama
 </p>
 
 <br>
@@ -108,7 +118,7 @@
 <h2 align="center">📜 Certifications</h2>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/NPTEL-Introduction%20to%20IoT-FF69B4?style=for-the-badge" alt="NPTEL IoT">
+  <img src="https://img.shields.io/badge/NPTEL-Introduction%20to%20Internet%20of%20Things-FF69B4?style=for-the-badge" alt="NPTEL IoT">
   <img src="https://img.shields.io/badge/MathWorks-MATLAB%20Onramp-EF93C4?style=for-the-badge" alt="MATLAB Onramp">
   <img src="https://img.shields.io/badge/HackerRank-Python-FF69B4?style=for-the-badge" alt="HackerRank Python">
 </div>
@@ -120,61 +130,29 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Orion%201.0-EF93C4?style=for-the-badge" alt="Orion 1.0">
-  <img src="https://img.shields.io/badge/Seva%20First%20Innovation%20Challenge-FF69B4?style=for-the-badge" alt="Seva First">
+  <img src="https://img.shields.io/badge/Seva%20First%20Innovation%20Challenge-FF69B4?style=for-the-badge" alt="Seva First Innovation Challenge">
   <img src="https://img.shields.io/badge/First%20Commit-EF93C4?style=for-the-badge" alt="First Commit">
   <img src="https://img.shields.io/badge/Vibe%20Codex-FF69B4?style=for-the-badge" alt="Vibe Codex">
 </div>
 
 <br>
 
-<!-- ========== GITHUB STATS ========== -->
-<h2 align="center">📊 GitHub Stats</h2>
+<!-- ========== LEADERSHIP ========== -->
+<h2 align="center">🌟 Leadership and Activities</h2>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Keerthi01-tech&theme=default&background=00000000&ring=FF69B4&fire=EF93C4&currStreakLabel=FF69B4&sideLabels=F8BBD0&currStreakNum=FF69B4&sideNums=FF69B4&dates=EF93C4&stroke=F8BBD0&hide_border=true" alt="GitHub Streak">
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Keerthi01-tech&bg_color=FFF0F6&color=FF69B4&line=EF93C4&point=C2185B&area=true&area_color=F8BBD0&hide_border=true&radius=10" alt="Activity Graph" width="95%">
-</div>
-
-<br>
-
-<!-- ========== CONTRIBUTION SNAKE ========== -->
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<!--
-  The snake picture needs a GitHub Action to create it.
-  Add the file .github/workflows/snake.yml (Platane/snk action).
-  Until the Action runs once, this picture will look empty.
--->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Keerthi01-tech/Keerthi01-tech/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Keerthi01-tech/Keerthi01-tech/output/github-snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Keerthi01-tech/Keerthi01-tech/output/github-snake.svg" width="95%">
-  </picture>
-</div>
-
-<br>
-
-<!-- ========== CONNECT ========== -->
-<h2 align="center">🤝 Let's Connect</h2>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/keerthi-shri-4908493a8/"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://x.com/[X_USERNAME]"><img src="https://img.shields.io/badge/X-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.instagram.com/[INSTAGRAM_USERNAME]"><img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.tiktok.com/@[TIKTOK_USERNAME]"><img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
-  <a href="https://www.youtube.com/@[YOUTUBE_CHANNEL]"><img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="mailto:[YOUR_EMAIL]"><img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</div>
-
-<br>
-
-<!-- ========== FOOTER ========== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:C2185B&height=120&section=footer" width="100%" alt="Footer">
-</div>
+<table align="center">
+  <tr>
+    <td>🎪 Member, <b>Event Management Committee</b>, Sathyabama Institute</td>
+  </tr>
+  <tr>
+    <td>🤖 Member, <b>Student AI Chapter</b></td>
+  </tr>
+  <tr>
+    <td>📋 Head of the <b>Organising Committee</b> in Class 12</td>
+  </tr>
+  <tr>
+    <td>🏅 <b>House Captain</b> for Sports in Class 10</td>
+  </tr>
+  <tr>
+    <td>🌍 Volunteer in a service activity under the <b>Universal Human Values</b> project</td>
+  </tr>
