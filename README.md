@@ -1,9 +1,9 @@
-<!-- ========== BANNER (light / dark) ========== -->
+<!-- ========== BANNER ========== -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Welcome%20to%20my%20profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Welcome%20to%20my%20profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38">
-    <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Welcome%20to%20my%20profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:C2185B,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20%26%20Data%20Science%20%7C%20Sathyabama%20Institute%20of%20Science%20and%20Technology&descSize=16&descAlignY=58">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:C2185B,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20%26%20Data%20Science%20%7C%20Sathyabama%20Institute%20of%20Science%20and%20Technology&descSize=16&descAlignY=58">
+    <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:C2185B,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20%26%20Data%20Science%20%7C%20Sathyabama%20Institute%20of%20Science%20and%20Technology&descSize=16&descAlignY=58" width="100%">
   </picture>
 </div>
 
@@ -34,15 +34,43 @@
 <table align="center" width="100%">
   <tr>
     <td width="65%" valign="top">
-      <p>🎓 B.Tech Artificial Intelligence and Data Science student at <b>Sathyabama Institute of Science and Technology</b> (CGPA 9.6).</p>
-      <p>🚀 I built <b>EduGuide AI</b>, an explainable academic risk prediction and guidance platform using Flask, scikit-learn, SHAP and a local Ollama AI assistant.</p>
+      <p>🎓 B.Tech Artificial Intelligence and Data Science student at <b>Sathyabama Institute of Science and Technology</b>, with a CGPA of 9.6.</p>
+      <p>🚀 I independently built <b>EduGuide AI</b>, an explainable academic risk prediction and guidance platform using Flask, scikit-learn, SHAP and a locally run Ollama AI assistant.</p>
       <p>🌱 I'm building my skills in Python, Java and C.</p>
-      <p>🏆 I take part in hackathons like Orion 1.0, Seva First Innovation Challenge, First Commit and Vibe Codex.</p>
+      <p>🏆 I take part in hackathons to learn by building real projects.</p>
       <p>🤝 Member of the Student AI Chapter and the Event Management Committee.</p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="[IMAGE_URL]" alt="About me image" width="100%">
+      <img src="https://github.com/Keerthi01-tech.png" alt="Keerthi Shri G" width="100%">
     </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- ========== QUICK FACTS ========== -->
+<h2 align="center">📋 Quick Facts</h2>
+
+<table align="center">
+  <tr>
+    <td><b>🎓 Education</b></td>
+    <td>B.Tech AI &amp; Data Science, Sathyabama Institute of Science and Technology</td>
+  </tr>
+  <tr>
+    <td><b>📈 CGPA</b></td>
+    <td>9.6</td>
+  </tr>
+  <tr>
+    <td><b>🔭 Working on</b></td>
+    <td>EduGuide AI</td>
+  </tr>
+  <tr>
+    <td><b>🌱 Learning</b></td>
+    <td>Python, Java, C</td>
+  </tr>
+  <tr>
+    <td><b>🗣️ Languages</b></td>
+    <td>English, Tamil</td>
   </tr>
 </table>
 
@@ -68,6 +96,35 @@
   </a>
 </div>
 
+<p align="center">
+  Python • Flask • SQLAlchemy • SQLite • scikit-learn • SHAP • pandas • Ollama • Chart.js<br>
+  Risk levels (low / medium / high), SHAP explanations, dashboards for students, teachers and admins,<br>
+  a local AI assistant, risk-change alerts, a teacher what-if simulator and a fairness review.
+</p>
+
+<br>
+
+<!-- ========== CERTIFICATIONS ========== -->
+<h2 align="center">📜 Certifications</h2>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/NPTEL-Introduction%20to%20IoT-FF69B4?style=for-the-badge" alt="NPTEL IoT">
+  <img src="https://img.shields.io/badge/MathWorks-MATLAB%20Onramp-EF93C4?style=for-the-badge" alt="MATLAB Onramp">
+  <img src="https://img.shields.io/badge/HackerRank-Python-FF69B4?style=for-the-badge" alt="HackerRank Python">
+</div>
+
+<br>
+
+<!-- ========== HACKATHONS ========== -->
+<h2 align="center">🏆 Hackathons</h2>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Orion%201.0-EF93C4?style=for-the-badge" alt="Orion 1.0">
+  <img src="https://img.shields.io/badge/Seva%20First%20Innovation%20Challenge-FF69B4?style=for-the-badge" alt="Seva First">
+  <img src="https://img.shields.io/badge/First%20Commit-EF93C4?style=for-the-badge" alt="First Commit">
+  <img src="https://img.shields.io/badge/Vibe%20Codex-FF69B4?style=for-the-badge" alt="Vibe Codex">
+</div>
+
 <br>
 
 <!-- ========== GITHUB STATS ========== -->
@@ -80,7 +137,7 @@
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Keerthi01-tech&bg_color=00000000&color=FF69B4&line=EF93C4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true" alt="Activity Graph" width="95%">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Keerthi01-tech&bg_color=FFF0F6&color=FF69B4&line=EF93C4&point=C2185B&area=true&area_color=F8BBD0&hide_border=true&radius=10" alt="Activity Graph" width="95%">
 </div>
 
 <br>
@@ -119,5 +176,5 @@
 
 <!-- ========== FOOTER ========== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=120&section=footer" width="100%" alt="Footer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:C2185B&height=120&section=footer" width="100%" alt="Footer">
 </div>
