@@ -192,7 +192,8 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/keerthi-shri-4908493a8/"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-    <a href="https://github.com/Keerthi01-tech"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"></a>
+  <a href="https://www.instagram.com/keerthi_._shri"><img src="https://img.shields.io/badge/Instagram-EF93C4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://github.com/Keerthi01-tech"><img src="https://img.shields.io/badge/GitHub-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </div>
 
 <br>
