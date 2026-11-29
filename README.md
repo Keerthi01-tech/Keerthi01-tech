@@ -151,9 +151,6 @@
 
 <br>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Keerthi01-tech&bg_color=FFF0F6&color=C2185B&line=FF69B4&point=880E4F&area=true&area_color=F8BBD0&hide_border=true&radius=10" alt="Activity Graph" width="95%">
-</div>
 
 <br>
 
